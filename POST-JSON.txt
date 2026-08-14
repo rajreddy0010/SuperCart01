@@ -1,0 +1,12 @@
+{
+	"Product_Weight": 15,
+	"Product_Sugar_Content": "Low Sugar",
+	"Product_Allocated_Area": 0.05,
+	"Product_MRP": 2500,
+	"Store_Size": "Medium",
+	"Store_Location_City_Type": "Tier 2",
+	"Store_Type": "Supermarket Type2",
+	"Product_Id_char": "FD",
+	"Store_Age_Years": 20,
+	"Product_Type_Category": "Perishables"
+}
